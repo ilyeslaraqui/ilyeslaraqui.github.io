@@ -130,6 +130,11 @@ PROJECTS = [
   {fig('rocker.jpg', 'One damper for both wheels. The rocker doubles as an adjustable torsion bar.', 'wide')}
  </div>
 </section>
+<section>
+ <h2>The design moving</h2>
+ <p>The full front suspension animated in Fusion 360: a single damper and the torsion-bar rocker shared between both wheels.</p>
+ <div class="solo">{vid('front-suspension', 'Front suspension kinematics in Fusion 360.')}</div>
+</section>
 <section class="two">
  <div>
   <h2>Checked on a real prototype</h2>
